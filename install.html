@@ -137,13 +137,18 @@ go.onclick = function(){
     }
     if (window.crypto && crypto.subtle && crypto.subtle.digest && location.protocol === 'https:') {
       crypto.subtle.digest('SHA-256', blob).then(function(d){ verdict(hex(d)); })
-        .catch(function(){ say('تم التجميع — مقدرناش نتحقق من البصمة.', ''); });
+        .catch(function(){ jsHash(); });
     } else {
+      jsHash();
+    }
+    function jsHash(){
       say('بنتحقق من البصمة (ممكن تاخد ثواني)…');
       setTimeout(function(){
-        var all = new Uint8Array(TOTAL), o = 0;
-        for (var k = 0; k < chunks.length; k++) { all.set(new Uint8Array(chunks[k]), o); o += chunks[k].byteLength; }
-        verdict(sha256Hex(all.buffer));
+        try{
+          var all = new Uint8Array(TOTAL), o = 0;
+          for (var k = 0; k < chunks.length; k++) { all.set(new Uint8Array(chunks[k]), o); o += chunks[k].byteLength; }
+          verdict(sha256Hex(all.buffer));
+        }catch(e){ say('تم التجميع — بس مقدرناش نتحقق من البصمة (' + e.message + ').', ''); }
       }, 50);
     }
   }
