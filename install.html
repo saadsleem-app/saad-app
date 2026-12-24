@@ -3,7 +3,7 @@
  
  
  
- تنزيل تطبيق سعد — vc57 
+ تنزيل تطبيق سعد — vc58 
  
 :root{--bg:#14110d;--card:#1f1a14;--ink:#f3ece1;--ink2:#b9ad9c;--acc:#c99a4b;--ok:#4caf7d;--bad:#d05353}
 *{box-sizing:border-box}
@@ -44,7 +44,7 @@ code{font-size:.8rem;word-break:break-all;color:var(--ink2)}
  رقم النسخة 56 · 2.0 
  الحجم 318,010,285 بايت (304 ميجا) 
  عدد الأجزاء 14 
- بصمة الملف (SHA-256) 74273709d08a5d4d1942c192df3927bcb7ef55b05659e4d564d68c4309385f9f 
+ بصمة الملف (SHA-256) 0e7991f7d7e8d11223d01c2d71ad1c9a41b2e40a2f808b2794056b00f723fda0 
  
  جاهز — دوس الزرار. 
  نزّل التطبيق 
@@ -58,9 +58,9 @@ code{font-size:.8rem;word-break:break-all;color:var(--ink2)}
  
  
 var PARTS = 14;
-var BASE = 'https://raw.githubusercontent.com/saadsleem-app/saad-app/main/apk/saad-vc57.part';
-var EXPECT = '74273709d08a5d4d1942c192df3927bcb7ef55b05659e4d564d68c4309385f9f';
-var TOTAL = 317314910;
+var BASE = 'https://raw.githubusercontent.com/saadsleem-app/saad-app/main/apk/saad-vc58.part';
+var EXPECT = '0e7991f7d7e8d11223d01c2d71ad1c9a41b2e40a2f808b2794056b00f723fda0';
+var TOTAL = 317319006;
 var st = document.getElementById('state'), bar = document.getElementById('bar'), go = document.getElementById('go');
 function say(t, cls){ st.textContent = t; st.className = 'note ' + (cls || ''); }
 function pct(p){ bar.style.width = Math.max(0, Math.min(100, p)) + '%'; }
@@ -132,7 +132,7 @@ go.onclick = function(){
  var blob = new Blob(chunks, {type:'application/vnd.android.package-archive'});
  var a = document.createElement('a');
  a.href = URL.createObjectURL(blob);
- a.download = 'saad-vc57.apk';
+ a.download = 'saad-vc58.apk';
  a.click();
  function verdict(h){
  if (h === EXPECT) { pct(100); say('تم ✓ الملف كامل وبصمته مطابقة. لو التنزيل ما بدأش، دوس الزرار تاني.', 'ok'); }
