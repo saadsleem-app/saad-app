@@ -1,13 +1,13 @@
 {
  "version_code": 61,
  "version_name": "2.5",
- "built_at": "2026-12-24T18:57:36",
+ "built_at": "2026-12-24T19:07:55",
  "total_files": 5539,
  "changed_files": 139,
  "deleted_files": 1,
- "sha256": "f7063e8db9be631b2f63d13201bc31b5a53d61471e314c2849714dae44b46609",
- "size": 4845992,
- "url": "",
+ "sha256": "3993a3dba6c40093129b03c71e5299f26eb9ed219321de382868a39ab3e364f0",
+ "size": 4845990,
+ "url": "https://saadsleem-app.github.io/saad-app/update.zip",
  "deleted": [
   "audio/line/a1-l59-17.mp3"
  ],
