@@ -1,0 +1,76 @@
+{
+ "parts": [
+  {
+   "name": "saad-vc57.part01",
+   "bytes": 24000000,
+   "sha256": "1f102dc8a45d4dc01a7dcba68beb55629e62f57f58011879bc2885e27703b958"
+  },
+  {
+   "name": "saad-vc57.part02",
+   "bytes": 24000000,
+   "sha256": "fb17ef4fb606f039897903c5454d5932766d3d2a1a83a3a4157af4c0fdc90290"
+  },
+  {
+   "name": "saad-vc57.part03",
+   "bytes": 24000000,
+   "sha256": "7648fd96f5f2fd77d5c4282f41941a3c36a81f45d55e0aa317f9cf2d9f8f39a5"
+  },
+  {
+   "name": "saad-vc57.part04",
+   "bytes": 24000000,
+   "sha256": "63a937df322ac690d0d7bceabcfe569cc0d712f934ea32240dd1976365d64c39"
+  },
+  {
+   "name": "saad-vc57.part05",
+   "bytes": 24000000,
+   "sha256": "93bb2d513e82c4da17a69c3c5d68dc691d10b29ea142ba25fa514bb39f9c22c4"
+  },
+  {
+   "name": "saad-vc57.part06",
+   "bytes": 24000000,
+   "sha256": "b2402bb724fada0d5ac6895d88f9be3e4847517928cf5f24b360cd49e2ee1396"
+  },
+  {
+   "name": "saad-vc57.part07",
+   "bytes": 24000000,
+   "sha256": "3492440c599a26750e0b63f0942ad0c5206a27f85e028682c75c0b4c2a9fe53e"
+  },
+  {
+   "name": "saad-vc57.part08",
+   "bytes": 24000000,
+   "sha256": "8ed56fd06e400705effd95c1eaf42bce4c0712ed9f51cce8626be2bf1224bc57"
+  },
+  {
+   "name": "saad-vc57.part09",
+   "bytes": 24000000,
+   "sha256": "673bd7d6d6d9981bc18d0c9f7c999713b2a5a55b25bad36ed02fe03a6428d7cb"
+  },
+  {
+   "name": "saad-vc57.part10",
+   "bytes": 24000000,
+   "sha256": "99e98826ad8465f5927fa54613ea8bc3e9c8b95f53d8a0b3ff150c7252b24a90"
+  },
+  {
+   "name": "saad-vc57.part11",
+   "bytes": 24000000,
+   "sha256": "de6e9d37a6e3c24a04a3114e4d0883bbb7e4d718ea382ebbf61b9b75c3655d3c"
+  },
+  {
+   "name": "saad-vc57.part12",
+   "bytes": 24000000,
+   "sha256": "0efd2abc3db71399a67433edbe84b5192a6dc20cbab11a859385cc77fc5db693"
+  },
+  {
+   "name": "saad-vc57.part13",
+   "bytes": 24000000,
+   "sha256": "14fc33d481f1235dfefd2900a05a180bf1d1852f4dd30d8aa37707278aa50a21"
+  },
+  {
+   "name": "saad-vc57.part14",
+   "bytes": 5314910,
+   "sha256": "485aca392541de56fba5ca61a1e73887ded2fd71f17a147dc5871bef9d76972c"
+  }
+ ],
+ "apk_sha256": "74273709d08a5d4d1942c192df3927bcb7ef55b05659e4d564d68c4309385f9f",
+ "apk_bytes": 317314910
+}
