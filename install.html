@@ -1,10 +1,10 @@
-
- 
- 
- 
- 
- تنزيل تطبيق سعد — vc61 
- 
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تنزيل تطبيق سعد</title>
+<style>
 :root{--bg:#14110d;--card:#1f1a14;--ink:#f3ece1;--ink2:#b9ad9c;--acc:#c99a4b;--ok:#4caf7d;--bad:#d05353}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.8}
@@ -15,148 +15,164 @@ h1{font-size:1.35rem;margin:8px 0 4px}
 .row{display:flex;justify-content:space-between;gap:10px;font-size:.9rem;padding:4px 0;border-bottom:1px solid #2a241d}
 .row:last-child{border:0}
 .k{color:var(--ink2)}
-.v{font-variant-numeric:tabular-nums}
-button{width:100%;padding:14px;border-radius:12px;border:0;background:var(--acc);color:#1a1409;font-size:1.05rem;font-weight:700;margin-top:6px}
-button:disabled{opacity:.55}
-.note{font-size:.85rem;color:var(--ink2)}
+.v{font-variant-numeric:tabular-nums;word-break:break-all;text-align:left;direction:ltr}
+button{width:100%;padding:14px;border-radius:12px;border:0;background:var(--acc);color:#1a1409;font-size:1.05rem;font-weight:700;margin-top:6px;cursor:pointer}
+button:disabled{opacity:.55;cursor:default}
+.note{font-size:.85rem;color:var(--ink2);margin:6px 0 0}
 .warn{background:#2a1f14;border:1px solid #4a3722;color:#f0d9b0}
 .big{border-width:2px}
 .bigh{font-size:1.2rem;font-weight:800;margin-bottom:6px;color:#ffd9a0}
-.card.warn.big .note{font-size:1rem;line-height:1.9}
 .bar{height:8px;background:#2a241d;border-radius:6px;overflow:hidden;margin:10px 0 4px}
 .bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .2s}
 #state{font-size:.9rem;min-height:1.6em}
 .ok{color:var(--ok)}.bad{color:var(--bad)}
 code{font-size:.8rem;word-break:break-all;color:var(--ink2)}
- 
- 
- 
- 
- تطبيق سعد — النسخة ٥٦ (٢٫٠) 
- التطبيق محفوظ على حسابك في جيت هاب كأجزاء، والصفحة دي بتجمعهم وترجّعلك ملف APK واحد. 
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>تنزيل تطبيق سعد</h1>
+  <p class="sub">التطبيق محفوظ على حسابك في جيت هاب كأجزاء، والصفحة دي بتجمعهم وترجّعلك ملف APK واحد.</p>
 
- 
- افتح الصفحة دي من كمبيوتر 
- الملف ٣٠٤ ميجا والصفحة بتجمّعه في رام المتصفح، وعلى الموبايل ممكن تفشل. لو مفيش كمبيوتر: جرّب من الموبايل، ولو فشلت افتح نفس اللينك من كمبيوتر ونزّل الملف وانقله للموبايل بالتليفون أو الكابل. 
- 
+  <div class="card warn big">
+    <div class="bigh">افتح الصفحة دي من كمبيوتر</div>
+    <p class="note">الملف <b id="mb">—</b> والصفحة بتجمّعه في رام المتصفح، وعلى الموبايل ممكن تفشل. لو مفيش كمبيوتر: جرّب من الموبايل، ولو فشلت افتح نفس اللينك من كمبيوتر ونزّل الملف وانقله للموبايل بالتليفون أو الكابل.</p>
+  </div>
 
- 
- رقم النسخة 56 · 2.0 
- الحجم 318,010,285 بايت (304 ميجا) 
- عدد الأجزاء 14 
- بصمة الملف (SHA-256) 9aef62e3c362adc3d2db42d3822e3b9610dd0aa40939be22ea213e683f07fca3 
- 
- جاهز — دوس الزرار. 
- نزّل التطبيق 
- 
+  <div class="card">
+    <div class="row"><span class="k">رقم النسخة</span><span class="v" id="ver">…</span></div>
+    <div class="row"><span class="k">الحجم</span><span class="v" id="size">…</span></div>
+    <div class="row"><span class="k">عدد الأجزاء</span><span class="v" id="nparts">…</span></div>
+    <div class="row"><span class="k">بصمة الملف (SHA-256)</span><span class="v" id="sha">…</span></div>
+    <div id="bar" class="bar"><i></i></div>
+    <div id="state" class="note">بنجهّز الأرقام…</div>
+    <button id="go" disabled>نزّل التطبيق</button>
+  </div>
 
- 
- بعد التنزيل افتح الملف واسمح بالتثبيت من مصدر غير معروف لو طلب 
- هيتثبت فوق النسخة القديمة بدون مسح بياناتك (نفس التوقيع) 
- 
- لو البصمة اللي ظهرت فوق مش مطابقة للبصمة المكتوبة، الملف ناقص — أعد التنزيل. 
- 
- 
-var PARTS = 14;
-var BASE = 'https://raw.githubusercontent.com/saadsleem-app/saad-app/main/apk/saad-vc61.part';
-var EXPECT = '9aef62e3c362adc3d2db42d3822e3b9610dd0aa40939be22ea213e683f07fca3';
-var TOTAL = 317265758;
-var st = document.getElementById('state'), bar = document.getElementById('bar'), go = document.getElementById('go');
+  <div class="card">
+    <p class="note">بعد التنزيل افتح الملف واسمح بالتثبيت من مصدر غير معروف لو طلب.</p>
+    <p class="note">هيتثبت فوق النسخة القديمة بدون مسح بياناتك (نفس التوقيع).</p>
+    <p class="note">لو البصمة اللي ظهرت فوق مش مطابقة للبصمة المكتوبة، الملف ناقص — أعد التنزيل.</p>
+  </div>
+</div>
+
+<script>
+/* كل الأرقام من apk/parts.json — مصدر واحد، مفيش رقم مكتوب بالإيد */
+var META = null, PARTS = 0, TOTAL = 0, EXPECT = '', BASE = '', APKNAME = 'saad.apk';
+var st = document.getElementById('state'), bar = document.getElementById('bar').firstElementChild,
+    go = document.getElementById('go');
 function say(t, cls){ st.textContent = t; st.className = 'note ' + (cls || ''); }
 function pct(p){ bar.style.width = Math.max(0, Math.min(100, p)) + '%'; }
+function mb(b){ return (Math.round(b / 1048576 * 10) / 10).toLocaleString('en-US'); }
+
+fetch('apk/parts.json', {cache:'no-store'}).then(function(r){
+  if(!r.ok) throw new Error('parts.json ' + r.status);
+  return r.json();
+}).then(function(d){
+  META = d;
+  var list = d.parts || [];
+  PARTS = list.length;
+  TOTAL = d.apk_bytes || list.reduce(function(a, p){ return a + (p.bytes || 0); }, 0);
+  EXPECT = String(d.apk_sha256 || '').toLowerCase();
+  APKNAME = d.apk_name || 'saad.apk';
+  var firstName = (list[0] && list[0].name) || '';
+  BASE = firstName.replace(/\d+$/, '');        /* saad-vc61.part01 → saad-vc61.part */
+  document.getElementById('ver').textContent = 'vc' + (d.version_code || '?') + ' · ' + (d.version_name || '');
+  document.getElementById('size').textContent = TOTAL.toLocaleString('en-US') + ' بايت (' + mb(TOTAL) + ' ميجا)';
+  document.getElementById('nparts').textContent = PARTS;
+  document.getElementById('sha').textContent = EXPECT;
+  document.getElementById('mb').textContent = mb(TOTAL) + ' ميجا';
+  say('جاهز — دوس الزرار.');
+  go.disabled = false;
+}).catch(function(e){
+  say('مقدرناش نقرا أرقام الملف (' + e.message + ') — أعد تحميل الصفحة.', 'bad');
+});
 
 function sha256Hex(ab){
- var K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
- 0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
- 0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
- 0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
- 0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
- 0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
- 0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
- 0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
- var H=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
- var bytes=new Uint8Array(ab), l=bytes.length, withOne=l+1, pad=((withOne+8+63)>>6)<<6;
- var buf=new Uint8Array(pad); buf.set(bytes); buf[l]=0x80;
- var bits=l*8, dv=new DataView(buf.buffer);
- dv.setUint32(pad-4, bits>>>0); dv.setUint32(pad-8, Math.floor(bits/4294967296)>>>0);
- var w=new Int32Array(64);
- function rr(x,n){return (x>>>n)|(x<<(32-n));}
- for(var off=0; off<pad; off+=64){
- for(var i=0;i<16;i++) w[i]=dv.getInt32(off+i*4);
- for(i=16;i<64;i++){
- var s0=rr(w[i-15],7)^rr(w[i-15],18)^(w[i-15]>>>3);
- var s1=rr(w[i-2],17)^rr(w[i-2],19)^(w[i-2]>>>10);
- w[i]=(w[i-16]+s0+w[i-7]+s1)|0;
- }
- var a=H[0],b=H[1],c=H[2],d=H[3],e=H[4],f=H[5],g=H[6],h=H[7];
- for(i=0;i<64;i++){
- var S1=rr(e,6)^rr(e,11)^rr(e,25), ch=(e&f)^(~e&g);
- var t1=(h+S1+ch+K[i]+w[i])|0;
- var S0=rr(a,2)^rr(a,13)^rr(a,22), mj=(a&b)^(a&c)^(b&c);
- var t2=(S0+mj)|0;
- h=g;g=f;f=e;e=(d+t1)|0;d=c;c=b;b=a;a=(t1+t2)|0;
- }
- H[0]=(H[0]+a)|0;H[1]=(H[1]+b)|0;H[2]=(H[2]+c)|0;H[3]=(H[3]+d)|0;
- H[4]=(H[4]+e)|0;H[5]=(H[5]+f)|0;H[6]=(H[6]+g)|0;H[7]=(H[7]+h)|0;
- }
- return H.map(function(x){return ('00000000'+(x>>>0).toString(16)).slice(-8);}).join('');
+  var K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+  0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+  0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+  0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+  0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+  0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+  0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+  0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  var H=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  var bytes=new Uint8Array(ab), l=bytes.length, withOne=l+1, pad=((withOne+8+63)>>6)<<6;
+  var buf=new Uint8Array(pad); buf.set(bytes); buf[l]=0x80;
+  var bits=l*8, dv=new DataView(buf.buffer);
+  dv.setUint32(pad-4, bits>>>0); dv.setUint32(pad-8, Math.floor(bits/4294967296)>>>0);
+  var w=new Int32Array(64);
+  function rr(x,n){return (x>>>n)|(x<<(32-n));}
+  for(var off=0; off<pad; off+=64){
+    for(var i=0;i<16;i++) w[i]=dv.getInt32(off+i*4);
+    for(i=16;i<64;i++){
+      var s0=rr(w[i-15],7)^rr(w[i-15],18)^(w[i-15]>>>3);
+      var s1=rr(w[i-2],17)^rr(w[i-2],19)^(w[i-2]>>>10);
+      w[i]=(w[i-16]+s0+w[i-7]+s1)|0;
+    }
+    var a=H[0],b=H[1],c=H[2],d=H[3],e=H[4],f=H[5],g=H[6],h=H[7];
+    for(i=0;i<64;i++){
+      var S1=rr(e,6)^rr(e,11)^rr(e,25), ch=(e&f)^(~e&g);
+      var t1=(h+S1+ch+K[i]+w[i])|0;
+      var S0=rr(a,2)^rr(a,13)^rr(a,22), mj=(a&b)^(a&c)^(b&c);
+      var t2=(S0+mj)|0;
+      h=g;g=f;f=e;e=(d+t1)|0;d=c;c=b;b=a;a=(t1+t2)|0;
+    }
+    H[0]=(H[0]+a)|0;H[1]=(H[1]+b)|0;H[2]=(H[2]+c)|0;H[3]=(H[3]+d)|0;
+    H[4]=(H[4]+e)|0;H[5]=(H[5]+f)|0;H[6]=(H[6]+g)|0;H[7]=(H[7]+h)|0;
+  }
+  return H.map(function(x){return ('00000000'+(x>>>0).toString(16)).slice(-8);}).join('');
 }
+function hex(buf){ var b=new Uint8Array(buf), s=''; for(var i=0;i<b.length;i++) s+=('0'+b[i].toString(16)).slice(-2); return s; }
 
-function hex(buf){
- var b = new Uint8Array(buf), s = '';
- for (var i = 0; i < b.length; i++) s += ('0' + b[i].toString(16)).slice(-2);
- return s;
-}
 go.onclick = function(){
- go.disabled = true;
- var chunks = [], got = 0, i = 1;
- say('بننزّل الجزء ١ من ١٤…');
- function next(){
- if (i > PARTS) return assemble();
- var name = BASE + (i < 10 ? '0' + i : i);
- fetch(name, {cache:'no-store'}).then(function(r){
- if (!r.ok) throw new Error('الجزء ' + i + ' مش موجود (' + r.status + ')');
- return r.arrayBuffer();
- }).then(function(ab){
- chunks.push(ab); got += ab.byteLength;
- pct(got / TOTAL * 100);
- say('بننزّل الجزء ' + i + ' من ١٤… (' + Math.round(got / 1048576) + ' من ٣٠٤ ميجا)');
- i++; next();
- }).catch(function(e){
- say('فشل: ' + e.message + ' — جرّب من كمبيوتر أو أعد المحاولة.', 'bad');
- go.disabled = false;
- });
- }
- function assemble(){
- say('بنتحقق من الملف…');
- var blob = new Blob(chunks, {type:'application/vnd.android.package-archive'});
- var a = document.createElement('a');
- a.href = URL.createObjectURL(blob);
- a.download = 'saad-vc61.apk';
- a.click();
- function verdict(h){
- if (h === EXPECT) { pct(100); say('تم ✓ الملف كامل وبصمته مطابقة. لو التنزيل ما بدأش، دوس الزرار تاني.', 'ok'); }
- else { say('البصمة مش مطابقة — الملف ناقص، أعد التنزيل. (' + h.slice(0, 16) + '…)', 'bad'); }
- }
- if (window.crypto && crypto.subtle && crypto.subtle.digest && location.protocol === 'https:') {
- crypto.subtle.digest('SHA-256', blob).then(function(d){ verdict(hex(d)); })
- .catch(function(){ jsHash(); });
- } else {
- jsHash();
- }
- function jsHash(){
- say('بنتحقق من البصمة (ممكن تاخد ثواني)…');
- setTimeout(function(){
- try{
- var all = new Uint8Array(TOTAL), o = 0;
- for (var k = 0; k < chunks.length; k++) { all.set(new Uint8Array(chunks[k]), o); o += chunks[k].byteLength; }
- verdict(sha256Hex(all.buffer));
- }catch(e){ say('تم التجميع — بس مقدرناش نتحقق من البصمة (' + e.message + ').', ''); }
- }, 50);
- }
- }
- next();
+  go.disabled = true;
+  var chunks = [], got = 0, i = 1;
+  say('بننزّل الجزء ١ من ' + PARTS + '…');
+  function next(){
+    if (i > PARTS) return assemble();
+    var name = BASE + (i < 10 ? '0' + i : i);
+    fetch(name, {cache:'no-store'}).then(function(r){
+      if (!r.ok) throw new Error('الجزء ' + i + ' مش موجود (' + r.status + ')');
+      return r.arrayBuffer();
+    }).then(function(ab){
+      chunks.push(ab); got += ab.byteLength;
+      pct(got / TOTAL * 100);
+      say('بننزّل الجزء ' + i + ' من ' + PARTS + '… (' + mb(got) + ' من ' + mb(TOTAL) + ' ميجا)');
+      i++; next();
+    }).catch(function(e){
+      say('فشل: ' + e.message + ' — جرّب من كمبيوتر أو أعد المحاولة.', 'bad');
+      go.disabled = false;
+    });
+  }
+  function assemble(){
+    say('بنتحقق من الملف…');
+    var blob = new Blob(chunks, {type:'application/vnd.android.package-archive'});
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = APKNAME;
+    a.click();
+    function verdict(h){
+      if (h === EXPECT) { pct(100); say('تم ✓ الملف كامل وبصمته مطابقة. لو التنزيل ما بدأش، دوس الزرار تاني.', 'ok'); }
+      else { say('البصمة مش مطابقة — الملف ناقص، أعد التنزيل. (' + h.slice(0, 16) + '…)', 'bad'); }
+    }
+    if (window.crypto && crypto.subtle && crypto.subtle.digest && location.protocol === 'https:') {
+      crypto.subtle.digest('SHA-256', blob).then(function(d){ verdict(hex(d)); }).catch(function(){ jsHash(); });
+    } else { jsHash(); }
+    function jsHash(){
+      say('بنتحقق من البصمة (ممكن تاخد ثواني)…');
+      setTimeout(function(){
+        try{
+          var all = new Uint8Array(TOTAL), o = 0;
+          for (var k = 0; k < chunks.length; k++) { all.set(new Uint8Array(chunks[k]), o); o += chunks[k].byteLength; }
+          verdict(sha256Hex(all.buffer));
+        }catch(e){ say('تم التجميع — بس مقدرناش نتحقق من البصمة (' + e.message + ').', ''); }
+      }, 50);
+    }
+  }
+  next();
 };
- 
- 
- 
+</script>
+</body>
+</html>
