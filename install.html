@@ -138,7 +138,16 @@ go.onclick = function(){
       if (!r.ok) throw new Error('الجزء ' + i + ' مش موجود (' + r.status + ')');
       return r.arrayBuffer();
     }).then(function(ab){
+      if (part && part.sha256 && window.crypto && crypto.subtle && location.protocol === 'https:') {
+        return crypto.subtle.digest('SHA-256', ab).then(function(d){
+          if (hex(d) !== part.sha256.toLowerCase()) throw new Error('جزء ' + i + ' تالف (بصمته مش مطابقة)');
+          chunks.push(ab); got += ab.byteLength;
+        });
+      }
       chunks.push(ab); got += ab.byteLength;
+      return null;
+    }).then(function(){
+      if (i > PARTS) return;
       pct(got / TOTAL * 100);
       say('بننزّل الجزء ' + i + ' من ' + PARTS + '… (' + mb(got) + ' من ' + mb(TOTAL) + ' ميجا)');
       i++; next();
@@ -155,8 +164,6 @@ go.onclick = function(){
     a.download = APKNAME;
     a.click();
     function verdict(h){
-      var lastPart = (META && META.parts) ? META.parts[PARTS-1] : null;
-      if (lastPart && lastPart.sha256 && lastPart.sha256.toLowerCase() !== h) { say('الملف المجمّع مش مطابق لبصمة الجزء الأخير — دوس تاني.', 'bad'); return; }
       if (h === EXPECT) { pct(100); say('تم ✓ الملف كامل وبصمته مطابقة. لو التنزيل ما بدأش، دوس الزرار تاني.', 'ok'); }
       else { say('البصمة مش مطابقة — الملف ناقص، أعد التنزيل. (' + h.slice(0, 16) + '…)', 'bad'); }
     }
