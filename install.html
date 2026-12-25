@@ -65,7 +65,7 @@ function say(t, cls){ st.textContent = t; st.className = 'note ' + (cls || ''); 
 function pct(p){ bar.style.width = Math.max(0, Math.min(100, p)) + '%'; }
 function mb(b){ return (Math.round(b / 1048576 * 10) / 10).toLocaleString('en-US'); }
 
-fetch('apk/parts.json', {cache:'no-store'}).then(function(r){
+fetch('apk/parts.json?v=' + Date.now(), {cache:'no-store'}).then(function(r){
   if(!r.ok) throw new Error('parts.json ' + r.status);
   return r.json();
 }).then(function(d){
@@ -73,7 +73,7 @@ fetch('apk/parts.json', {cache:'no-store'}).then(function(r){
   var list = d.parts || [];
   PARTS = list.length;
   TOTAL = d.apk_bytes || list.reduce(function(a, p){ return a + (p.bytes || 0); }, 0);
-  EXPECT = String(d.apk_sha256 || '').toLowerCase();
+  EXPECT = String(d.sha256 || d.apk_sha256 || '').toLowerCase();
   APKNAME = d.apk_name || 'saad.apk';
   var firstName = (list[0] && list[0].name) || '';
   BASE = firstName.replace(/\d+$/, '');        /* saad-vc61.part01 → saad-vc61.part */
@@ -132,7 +132,7 @@ go.onclick = function(){
   say('بننزّل الجزء ١ من ' + PARTS + '…');
   function next(){
     if (i > PARTS) return assemble();
-    var name = BASE + (i < 10 ? '0' + i : i);
+    var name = (META && META[i-1] && META[i-1].name) ? META[i-1].name : (BASE + (i < 10 ? '0' + i : i));
     fetch(name, {cache:'no-store'}).then(function(r){
       if (!r.ok) throw new Error('الجزء ' + i + ' مش موجود (' + r.status + ')');
       return r.arrayBuffer();
@@ -154,6 +154,7 @@ go.onclick = function(){
     a.download = APKNAME;
     a.click();
     function verdict(h){
+      if (META && META[i-1] && META[i-1].sha256 && META[i-1].sha256.toLowerCase() !== h) { say('جزء ' + i + ' ناقص أو تالف — دوس تاني.', 'bad'); return; }
       if (h === EXPECT) { pct(100); say('تم ✓ الملف كامل وبصمته مطابقة. لو التنزيل ما بدأش، دوس الزرار تاني.', 'ok'); }
       else { say('البصمة مش مطابقة — الملف ناقص، أعد التنزيل. (' + h.slice(0, 16) + '…)', 'bad'); }
     }
