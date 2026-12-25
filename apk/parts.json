@@ -1,79 +1,139 @@
 {
+ "apk_name": "saad-vc62.apk",
+ "version_code": 62,
+ "version_name": "2.6",
+ "bytes": 609553001,
+ "sha256": "67048863e302563ce4db8558a79138d2b00e810b0f02e6280dd45e3d7e173914",
  "parts": [
   {
-   "name": "saad-vc61.part01",
+   "name": "saad-vc62.part00",
    "bytes": 24000000,
-   "sha256": "f9de1c4071709d0ab94b90c03da4a4ee906ae3c8a434797334d54fb1b4d747c6"
+   "sha256": "8712c43710c59d69ca769589597c2025fda1fd9bcc1b0fca633ed17d5dc8cdef"
   },
   {
-   "name": "saad-vc61.part02",
+   "name": "saad-vc62.part01",
    "bytes": 24000000,
-   "sha256": "435f7018ade61ba7b7463f4feaf32e1b57a8c85da763267644ced96912e2d40d"
+   "sha256": "1a06beed585be39d7fc39a9eac0d08e6fe006f3f9ea0a8fc8b8e998c6968ec80"
   },
   {
-   "name": "saad-vc61.part03",
+   "name": "saad-vc62.part02",
    "bytes": 24000000,
-   "sha256": "ecfbeb0e2083e9fa88f095fbaee0e875aaf9b9da801ef5f7821d2e2dc2e3514f"
+   "sha256": "d56d455dc0b68c728352cd535754227a6ea0c9f1b9a535b736995dd382cfc0a3"
   },
   {
-   "name": "saad-vc61.part04",
+   "name": "saad-vc62.part03",
    "bytes": 24000000,
-   "sha256": "2c2b8656ce811e5e83113737f785b3cf69548ec435c4d2c1d335a100686bfe10"
+   "sha256": "fe71bf096751c543f979282e96ca5f441fb4c3fb11bb2dae336e393bea2d160a"
   },
   {
-   "name": "saad-vc61.part05",
+   "name": "saad-vc62.part04",
    "bytes": 24000000,
-   "sha256": "849eb44cb1969f87d16fe5a6abd20aeb26c04972413cc67b0ab0c98222c6e6f3"
+   "sha256": "be0500e7145418e926b96af5e47f20fc140843820e3e4c60e7160f5c0d201e55"
   },
   {
-   "name": "saad-vc61.part06",
+   "name": "saad-vc62.part05",
    "bytes": 24000000,
-   "sha256": "48d91dc562006c4f179debe5113a5824cbd0f582967e30623aa2533dcb913d43"
+   "sha256": "c1bf6818bcc4cf98d3ff7c89a00be6ff84d2188f13f2fea7d2b6644e6df3843e"
   },
   {
-   "name": "saad-vc61.part07",
+   "name": "saad-vc62.part06",
    "bytes": 24000000,
-   "sha256": "ef70a59debad4806a76a5967aac00614dc4ddf65a199a557856f52b6c2680116"
+   "sha256": "e3c0c604069629dc2f0f4d5b6e5e5419cf346bcb1460a2e333fa3e406f7ea6e5"
   },
   {
-   "name": "saad-vc61.part08",
+   "name": "saad-vc62.part07",
    "bytes": 24000000,
-   "sha256": "c501374449d3d0e6723ebff6aa91040046c1b2131a4110fe207b7d7695f349e8"
+   "sha256": "cfc6c480e968dc205c3a2ee0a770b0a8d0aabc7e823c24d542239a6ec8bee0c9"
   },
   {
-   "name": "saad-vc61.part09",
+   "name": "saad-vc62.part08",
    "bytes": 24000000,
-   "sha256": "186b96feb7ad90508acee95767ee8414e576d410714c35d66bca715b3447722e"
+   "sha256": "acad3b7631523850be973a945097d0cbfc4ba3b7956e2e2e77548afeffabcae1"
   },
   {
-   "name": "saad-vc61.part10",
+   "name": "saad-vc62.part09",
    "bytes": 24000000,
-   "sha256": "37e4954efa4d99cdfb5049514f46a63646213c8b1ff5eace361dfc6c97992fec"
+   "sha256": "e0d9ca4a45bb723d946509f21c93bb7632b550e382062a6bd7f5bfa520c9c225"
   },
   {
-   "name": "saad-vc61.part11",
+   "name": "saad-vc62.part10",
    "bytes": 24000000,
-   "sha256": "f0a96c392a530b99b961032e2cd5610f872f34d69098b037ebb8a3ac53f0ef3d"
+   "sha256": "b5e54709432d7bdf82865a6f3b125b763358cf6800a428faeec6e2e0a3113d47"
   },
   {
-   "name": "saad-vc61.part12",
+   "name": "saad-vc62.part11",
    "bytes": 24000000,
-   "sha256": "c3a28a28018b2417d4722180b1848d6c8df6072de79b0ecc60029ad511c93280"
+   "sha256": "28f9fe3150b51d7aeda0559f4848b83644924b33485f63c6ab95d6bc7e9bfc09"
   },
   {
-   "name": "saad-vc61.part13",
+   "name": "saad-vc62.part12",
    "bytes": 24000000,
-   "sha256": "5ee3b6c65ecca1dff334c3ba1dd380bffe43b7445ba3e4c0bc38ceabcd4d9666"
+   "sha256": "2675b3c0ba46d4a4754850672e317434c0a951056abb5cb993327550d3e55cc2"
   },
   {
-   "name": "saad-vc61.part14",
-   "bytes": 5265758,
-   "sha256": "bcbffd4d617b742160a595b719ab57d77087ecd649ebba4bd100a813f10363c2"
+   "name": "saad-vc62.part13",
+   "bytes": 24000000,
+   "sha256": "cf46360684d7e1125fb27c1a488c8854322168ca34a26f621711db96f0a316ef"
+  },
+  {
+   "name": "saad-vc62.part14",
+   "bytes": 24000000,
+   "sha256": "e8c35888ea6b713f490e7f6cab598ad8e2d61e8714368f1e9909f94dbd9da658"
+  },
+  {
+   "name": "saad-vc62.part15",
+   "bytes": 24000000,
+   "sha256": "2ec621bf5f35610159e177563a32d4e0af3c907c4592661ef7625fb9b177abd4"
+  },
+  {
+   "name": "saad-vc62.part16",
+   "bytes": 24000000,
+   "sha256": "7deaf72854cdb306d5c0e142de9b31d8fd4fcdb1e17026a1ab8bd340ae47996c"
+  },
+  {
+   "name": "saad-vc62.part17",
+   "bytes": 24000000,
+   "sha256": "3138ac5ce8876adfccda05301cb54b3d3b21174699a72df3df1295bff5e6eced"
+  },
+  {
+   "name": "saad-vc62.part18",
+   "bytes": 24000000,
+   "sha256": "47c35edc79dc2401e0043472ed5384a8e5b3574c62503d46300b16d317aabb31"
+  },
+  {
+   "name": "saad-vc62.part19",
+   "bytes": 24000000,
+   "sha256": "7b8310f0f085612662749c43a5cdab269f0d7552bea6371ac10d7534afc67698"
+  },
+  {
+   "name": "saad-vc62.part20",
+   "bytes": 24000000,
+   "sha256": "7f7128c0d0d2612cec9c935551bcecbda9d23e9f93629598b90cbee2ff2e8a2e"
+  },
+  {
+   "name": "saad-vc62.part21",
+   "bytes": 24000000,
+   "sha256": "e346c6d10c5c9ecf8488d64967aef91a69baba849cfb6b64e4466c4f162f5804"
+  },
+  {
+   "name": "saad-vc62.part22",
+   "bytes": 24000000,
+   "sha256": "58e2ef5c08031a7fbbd7caf18f0affbd60e4ab83cafa64cc05614c66e2418e9b"
+  },
+  {
+   "name": "saad-vc62.part23",
+   "bytes": 24000000,
+   "sha256": "a1604d418af6f850fb4e268d5a2d905f01ed207a6f6147850fedd0e103c38e31"
+  },
+  {
+   "name": "saad-vc62.part24",
+   "bytes": 24000000,
+   "sha256": "1ede5589bda064ca7efa3633e0f7e69306f320fc8bb9edcf351fe0c8b6f60578"
+  },
+  {
+   "name": "saad-vc62.part25",
+   "bytes": 9553001,
+   "sha256": "9c0022b2908818f7101f8c9de2b64a9b29827378a51b0d28bac1c1f79ea44c66"
   }
- ],
- "apk_sha256": "9aef62e3c362adc3d2db42d3822e3b9610dd0aa40939be22ea213e683f07fca3",
- "apk_bytes": 317265758,
- "version_code": 61,
- "version_name": "2.5",
- "apk_name": "saad-vc61.apk"
+ ]
 }
