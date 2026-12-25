@@ -72,5 +72,8 @@
   }
  ],
  "apk_sha256": "9aef62e3c362adc3d2db42d3822e3b9610dd0aa40939be22ea213e683f07fca3",
- "apk_bytes": 317265758
+ "apk_bytes": 317265758,
+ "version_code": 61,
+ "version_name": "2.5",
+ "apk_name": "saad-vc61.apk"
 }
